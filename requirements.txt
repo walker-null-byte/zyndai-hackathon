@@ -1,0 +1,4 @@
+zyndai-agent>=0.2.3
+python-dotenv
+flask
+requests
